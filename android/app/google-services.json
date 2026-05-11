@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "82572944164",
+    "project_id": "let-s-cut-a5653",
+    "storage_bucket": "let-s-cut-a5653.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:82572944164:android:8f1d89d48b3defffbc89b1",
+        "android_client_info": {
+          "package_name": "com.example.barber_booking_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "82572944164-kgf0gful1s7ut6o9i999cb9vo00i80pk.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.barber_booking_app",
+            "certificate_hash": "30f0604093c51bcd28edac4140db67feeccc36b4"
+          }
+        },
+        {
+          "client_id": "82572944164-usgoonbitu5brf5ja1g0e4qvof0vi7vv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAWUWIHimHIJ2h1nr8dUFozt7REDenzORM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "82572944164-usgoonbitu5brf5ja1g0e4qvof0vi7vv.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "82572944164-qrf1uei21mlkgf5ginmdjcaf7qe57ths.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.barberBookingApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
